@@ -8,3 +8,24 @@
            botones.classList.add("is-active")
         });
         });
+
+
+        const searchForm= document.querySelector(".search-form")
+        searchInput.addEventListener("input", function(event) {
+         event.preventDefault()
+         console.log("input", event.target.value)
+        })
+
+        const filtro = document.querySelector("#filtro-proyectos");
+         const proyectos = document.querySelectorAll(".proyecto");
+
+         if (filtro) {
+         filtro.addEventListener("change", (event) => {
+            const seleccionado = event.target.value;
+
+            proyectos.forEach((proyecto) => {
+               const categoria = proyecto.dataset.categoria;
+               proyecto.hidden = !(seleccionado === "" || seleccionado === categoria);
+            });
+         });
+         }

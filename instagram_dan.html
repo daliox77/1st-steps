@@ -20,7 +20,30 @@
         <main>
             <img src="naruto.jpg" alt="Logo del sitio web" width="100" height="100">
             <p>Naruto Uzumaki</p>
+            <label for="filtro-proyectos">Filtrar proyectos</label>
+<select id="filtro-proyectos">
+  <option value="">Todos</option>
+  <option value="web">Web</option>
+  <option value="academico">Académico</option>
+  <option value="juego">Juegos</option>
+</select>
+
+<section class="proyectos">
+  <article class="proyecto" data-categoria="web">
+    <h3>DanxDev</h3>
+    <p>Mi CV en HTML, CSS y JavaScript.</p>
+  </article>
+  <article class="proyecto" data-categoria="juego">
+    <h3>Videojuego en C++</h3>
+    <p>Narrativa con tres niveles.</p>
+  </article>
+  <article class="proyecto" data-categoria="academico">
+    <h3>Simulación hidrológica</h3>
+    <p>Plataforma de alerta de inundaciones.</p>
+  </article>
+</section>
         </main>
+
         <div class="bloque_preguntas">
 
             <h3>Cuentame, que buscas?</h3>

@@ -138,25 +138,25 @@ h4{
     border-radius: 5px;
     cursor: pointer;
 }
-.button-interactivo{
-    &.is-active {
-        background-color: #66db06;
-        display: block;
-        margin-left: auto;
-        margin-right: auto;
-        padding: 10px 20px;
-        background-color: #66db06;
-        color: white;
-        border: none;
-        border-radius: 5px;
-        cursor: pointer;
-    }
+.button-interactivo {
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
+    background-color: #79be40;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
-.bloque_preguntas{
-    .bloque-preguntas {
+.button-interactivo.is-active {
+    background-color: #66db06;
+    cursor: not-allowed;
+}
+
+.bloque_preguntas {
     display: flex;
-    flex-direction: column; 
-    gap: 27px;           
+    flex-direction: column;
+    gap: 27px;
 }
-}
+[hidden] { display: none !important; }
