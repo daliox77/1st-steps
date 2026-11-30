@@ -101,11 +101,33 @@ h4{
 .redes-sociales{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    gap: px;
+    gap: 1 px;
     text-align: center;
     align-items: center;
 }
-#super_boton{
+#super_ig{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px 20px;
+    background-color: #79be40;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#super_tt{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px 20px;
+    background-color: #79be40;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#super_yt{
     display: block;
     margin-left: auto;
     margin-right: auto;
