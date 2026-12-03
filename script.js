@@ -21,4 +21,18 @@
             });
          
          });
+         
+        fetch('data.json')
+        .then(response => response.json())
+        .then(data => {
+         const proyectosContainer = document.querySelector('#proyectos'); 
+         console.log(proyectosContainer);
         
+         data.forEach((proyecto) => {
+            const tarjeta=document.createElement('article');
+            tarjeta.textContent=proyecto.titulo;
+            proyectosContainer.appendChild(tarjeta);
+        })
+
+
+        })
