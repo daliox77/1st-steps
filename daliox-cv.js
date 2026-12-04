@@ -1,3 +1,4 @@
+//WEB COMPONENTS
 class dalioxcv extends HTMLElement {
     constructor() {
         super(); //se llama al HTML element 
