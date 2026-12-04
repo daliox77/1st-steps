@@ -32,7 +32,14 @@
             const tarjeta=document.createElement('article');
             tarjeta.textContent=proyecto.titulo;
             proyectosContainer.appendChild(tarjeta);
-        })
 
+            const descripcion=document.createElement('p');
+            descripcion.textContent=proyecto.descripcion;
+            tarjeta.appendChild(descripcion);
+
+            const stack=document.createElement('p');
+            stack.textContent=proyecto.stack;
+            tarjeta.appendChild(stack);
+        })
 
         })

@@ -1,0 +1,1 @@
+import './daliox-cvliox.js'; //se importa el archivo daliox-cv.js para poder usar el componente en este archivo

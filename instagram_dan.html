@@ -7,60 +7,57 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DanxDev</title>
     <script type="module" src="script.js"></script>
+    <script type="module" src="daliox-cv.js"></script>
 </head>
-    <body>
 
+<body>
     <header class="instagram_header">
-        <h1>Aquí encontras mi contenido en Instagram</h1>
-       
-        <p>Sigues aquí?</p>
-
+        <daliox-cv></daliox-cv>
+        <h1>Aquí encuentras mi contenido en Instagram</h1>
+        <p>¿Sigues aquí?</p>
         <p>Mi nombre es Daniel Manchego, muchacho que pronto será Ing de Software</p>
+    </header>
 
-        <main>
+    <main>
+        <div>
             <img src="naruto.jpg" alt="Logo del sitio web" width="100" height="100">
             <p>Naruto Uzumaki</p>
-            <label for="filtro-proyectos">Filtrar proyectos</label>
+        </div>
 
-            <select id="filtro-proyectos">
-                <option value="">Todos</option>
-                <option value="c++">C++</option>
-                <option value="js">Js responsive</option>
-                <option value="java">Java</option>
-            </select>
+        <label for="filtro-proyectos">Filtrar proyectos</label>
+        <select id="filtro-proyectos">
+            <option value="">Todos</option>
+            <option value="c++">C++</option>
+            <option value="js">Js responsive</option>
+            <option value="java">Java</option>
+        </select>
 
-
-
-
-
-    <section id="proyectos" class="proyectos"></section>
-
-
-
-        </main>
+        <section id="proyectos" class="proyectos"></section>
 
         <div class="bloque_preguntas">
-
-            <h3>Cuentame, que buscas?</h3>
+            <h3>Cuéntame, ¿qué buscas?</h3>
             <select name="opciones" id="opciones1">
                 <option value="opcion1">Necesito renovar mi software1</option>
-                <option value="opcion2">Implementa IA a mi negocio1 </option>
+                <option value="opcion2">Implementa IA a mi negocio1</option>
                 <option value="opcion3">Busco un software a mi medida1</option>
             </select>
-            <h3>Cuentame, que buscas?</h3>
+
+            <h3>Cuéntame, ¿qué buscas?</h3>
             <select name="opciones" id="opciones2">
                 <option value="opcion1">Necesito renovar mi software2</option>
                 <option value="opcion2">Implementa IA a mi negocio2</option>
                 <option value="opcion3">Busco un software a mi medida2</option>
             </select>
+
             <button class="button-interactivo" id="super_boton">Submit :)</button>
         </div>
+
         <button onclick="window.location.href='redessociales.html'">Volver a la página anterior</button>
-    </header>
+    </main>
 
     <footer>
-            <p>&copy; 2026 DanxDev. Todos los derechos reservados.</p>
-        </footer>
-    </body>
-    
-    </html>
+        <p>&copy; 2026 DanxDev. Todos los derechos reservados.</p>
+    </footer>
+</body>
+
+</html>
