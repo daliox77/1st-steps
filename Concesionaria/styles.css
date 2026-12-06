@@ -1,0 +1,78 @@
+h1{
+    color: #E7D8C3;
+    font-size: 2.5em;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+h2{
+    color: #C6B7A2;
+    font-size: 2em;
+    text-align: center;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+main>div>section{
+    margin: 16px auto;
+    max-width: 800px;
+    max-height: auto;
+    padding: 1%;
+    background-color: #6a2931;
+    border-radius: 16px;
+    width: auto;
+}
+
+body>header{
+    background-color: #881e2f;
+    text-align: center;
+    width: 100%;
+}
+body>main{
+    text-align: center;
+}
+body{
+    background-color: #f3ece2;
+    width: 100%;
+    margin: 0;
+}
+li{
+    display: inline-block;
+    text-align: center;
+    margin: 0 10px;
+}
+a{
+    color: #E7D8C3;
+    text-decoration: underline;
+}
+p{
+    color: #E7D8C3;
+    font-size: 1.2em;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+footer>p{
+    color: #000000;
+    font-size: 1em;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+section>div.porcentaje{
+    background-color: #d8a25cc4;
+    color: #334f8a;
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-top: 1px;
+}
+section>div.porcentaje>p{
+    margin: 0;
+    color: #ffffff;
+}
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 20px;
+  align-items: start;
+}
