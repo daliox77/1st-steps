@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DanxDev</title>
+    <script type="module" src="script.js"></script>
+    <script type="module" src="daliox-cv.js"></script>
+    
+    <script type="module">
+        import React from "https://esm.sh/react?dev"; 
+        import ReactDOM from "https://esm.sh/react-dom/client?dev";
+
+         window.React = React;
+         window.ReactDOM = ReactDOM;
+    </script>
+    
+   
+    <script src="https://unpkg.com/@babel/standalone@7.20.0/babel.min.js"></script>
+
+    <script type="text/babel">
+        const titulo=<h1 style={{color: "blue", fontSize: "30px"}}>
+            Hola, soy Daniel Manchego, estudiante de Ing de Software</h1>
+
+        const rootEl= document.querySelector("#react-root");
+        const root=ReactDOM.createRoot(rootEl);
+        root.render(titulo);
+
+    </script>
+
+</head>
+
+<body>
+    <header>
+        <h1>Bienvenido a DanxDev</h1>
+    </header>
+    <main>
+        <section>
+            <h1>React</h1>
+            <div id="react-root"></div>
+
+
+
+        </section>
+    </main>
+   
+      
+    <footer>
+        <p>&copy; 2026 DanxDev. Todos los derechos reservados.</p>
+    </footer>
+</body>
+    
+    </html>

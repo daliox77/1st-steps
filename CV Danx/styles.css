@@ -160,3 +160,9 @@ h4{
     gap: 27px;
 }
 [hidden] { display: none !important; }
+
+h1{
+    text-align: center;
+    color: #4f8143;
+    font-size: 30px;
+}
