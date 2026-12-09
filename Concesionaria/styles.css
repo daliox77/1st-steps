@@ -13,12 +13,15 @@ h2{
 
 main>div>section{
     margin: 16px auto;
-    max-width: 800px;
+    max-width: auto;
     max-height: auto;
     padding: 1%;
     background-color: #6a2931;
     border-radius: 16px;
     width: auto;
+}
+.auto>div{
+    align-items: center;
 }
 
 body>header{
@@ -75,4 +78,10 @@ main {
   gap: 20px;
   padding: 20px;
   align-items: start;
+}
+.autos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
 }

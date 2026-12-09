@@ -1,7 +1,71 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Concesionaria</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
+
+
+<body>
+    <header>
+        <h1>Bienvenido a Manchego's</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="autos.html">Autos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="autos">
+        <div class="columna-central">
+            <section>
+                <h2>Autos Destacados</h2>
+                <p>Explora nuestra selección de autos destacados.</p>
+                <img src="imagenes/bmw-e30.jpg" alt="Autos Destacados" width="200" height="200">
+                <img src="imagenes/bmw-g20.jpg" alt="Autos Destacados" width="200" height="200">
+                <img src="imagenes/toyota-mr2.jpg" alt="Autos Destacados" width="200" height="200">
+
+            </section>
+
+            <section>
+                <h2>Buscador</h2>
+                <form id="buscador">
+                    <label for="marca">Marca:</label>
+
+                    <select id="marca" name="marca">
+                        <option value="">Seleccionar</option>
+                    </select>
+
+                    <label for="modelo">Modelo:</label>
+
+                    <select id="modelo" name="modelo">
+                        <option value="">Seleccionar</option>
+                    </select>
+
+                    <label for="precio">Precio máximo:</label>
+
+                    <select id="precio" name="precio">
+                        <option value="">Seleccionar</option>
+                    </select>
+
+                    <button type="submit">Buscar</button>
+
+            </section>
+
+            <section>
+                <h2>Contáctanos</h2>
+                <p>Si tienes alguna pregunta o deseas más información, no dudes en contactarnos.</p>
+            </section>
+        </div>
+    </main>
+    <footer>
+    <p>&copy; 2026 Concesionaria Manchego's. Todos los derechos reservados.</p>
+    </footer>
+       <script src="buscador.js"></script>
+</body>
+
+</html>
